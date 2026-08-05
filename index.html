@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joseph Lee | 이재원 — Finance Manager, KEPCO Amman</title>
+<meta name="description" content="한국전력공사 재무팀장(암만 근무) · 고려대 학사 · 카이스트 석사. 중동정세와 에너지산업 재무전략에 관심이 많은 발전하고 싶은 중간관리자, Joseph Lee의 소개 페이지.">
+<meta name="theme-color" content="#122A44">
+<style>
+  :root{
+    --navy:#1E3A5F;
+    --navy-dark:#122A44;
+    --ink:#1B2430;
+    --muted:#5C6B7A;
+    --line:#E1E6EB;
+    --bg:#F7F9FB;
+    --card:#FFFFFF;
+    --accent:#3E6FA3;
+    --radius:10px;
+    --maxw:920px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Pretendard','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  section{padding:88px 24px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(250,250,248,0.92);
+    backdrop-filter:saturate(180%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    max-width:var(--maxw);margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 24px;
+  }
+  .logo{font-weight:700;font-size:1.05rem;letter-spacing:-0.02em;color:var(--navy-dark);}
+  .navlinks{display:flex;gap:28px;list-style:none;}
+  .navlinks a{font-size:0.92rem;color:var(--muted);font-weight:500;transition:color .15s;}
+  .navlinks a:hover{color:var(--navy);}
+  .navtoggle{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .navtoggle span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;transition:.2s;}
+
+  /* Hero */
+  .hero{
+    padding:110px 24px 90px;
+    text-align:center;
+  }
+  .kicker{
+    font-size:0.82rem;letter-spacing:0.12em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:18px;
+  }
+  h1{
+    font-size:2.5rem;line-height:1.35;letter-spacing:-0.02em;
+    color:var(--navy-dark);font-weight:800;max-width:720px;margin:0 auto 20px;
+  }
+  h1 .accent{color:var(--navy);}
+  .hero p.lede{
+    color:var(--muted);font-size:1.05rem;max-width:600px;margin:0 auto 36px;
+  }
+  .hero p.lede strong{color:var(--ink);font-weight:700;}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:13px 28px;border-radius:999px;
+    font-size:0.92rem;font-weight:600;transition:transform .15s, box-shadow .15s;
+  }
+  .btn-primary{background:var(--navy-dark);color:#fff;}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(30,58,95,0.25);}
+  .btn-outline{border:1px solid var(--line);color:var(--ink);}
+  .btn-outline:hover{border-color:var(--navy);color:var(--navy);}
+  .avatar{
+    width:96px;height:96px;border-radius:50%;
+    margin:0 auto 28px;
+    background:linear-gradient(135deg,var(--navy) 0%, var(--navy-dark) 100%);
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:1.6rem;font-weight:700;letter-spacing:0.02em;
+    box-shadow:0 10px 24px rgba(20,41,63,0.22);
+  }
+
+  /* Section headings */
+  .eyebrow{font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px;}
+  h2{font-size:1.7rem;color:var(--navy-dark);letter-spacing:-0.01em;margin-bottom:14px;}
+  .section-desc{color:var(--muted);max-width:560px;margin-bottom:44px;}
+
+  /* About table */
+  .about-grid{
+    display:grid;grid-template-columns:220px 1fr;gap:0;
+    border-top:1px solid var(--line);
+  }
+  .about-row{display:contents;}
+  .about-row dt, .about-row dd{
+    padding:18px 0;border-bottom:1px solid var(--line);
+  }
+  .about-row dt{color:var(--muted);font-size:0.92rem;font-weight:600;}
+  .about-row dd{font-size:0.98rem;}
+  .about-note{margin-top:32px;color:var(--ink);font-size:0.98rem;max-width:640px;}
+
+  /* Interests grid */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;transition:border-color .15s, transform .15s;
+  }
+  .card:hover{border-color:var(--navy);transform:translateY(-3px);}
+  .card .tag{font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .card h3{font-size:1.08rem;color:var(--navy-dark);margin-bottom:10px;}
+  .card p{color:var(--muted);font-size:0.92rem;}
+
+  /* Career timeline */
+  .timeline{border-left:2px solid var(--line);margin-left:6px;}
+  .tl-item{position:relative;padding:0 0 36px 28px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{
+    content:"";position:absolute;left:-7px;top:4px;
+    width:12px;height:12px;border-radius:50%;background:var(--navy);border:3px solid var(--bg);
+  }
+  .tl-year{font-size:0.82rem;color:var(--accent);font-weight:700;letter-spacing:0.04em;margin-bottom:4px;}
+  .tl-title{font-size:1.02rem;font-weight:700;color:var(--ink);margin-bottom:4px;}
+  .tl-desc{color:var(--muted);font-size:0.92rem;}
+
+  /* Contact */
+  .contact-box{
+    background:var(--navy-dark);color:#fff;border-radius:16px;
+    padding:56px 40px;text-align:center;
+  }
+  .contact-box h2{color:#fff;}
+  .contact-box .section-desc{color:rgba(255,255,255,0.7);margin:0 auto 32px;}
+  .contact-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+  .contact-links a{
+    padding:13px 26px;border-radius:999px;border:1px solid rgba(255,255,255,0.25);
+    font-size:0.92rem;font-weight:600;transition:.15s;
+  }
+  .contact-links a:hover{background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.5);}
+  .contact-links a.primary{background:#fff;color:var(--navy-dark);border-color:#fff;}
+  .contact-links a.primary:hover{background:rgba(255,255,255,0.9);}
+
+  footer{
+    text-align:center;padding:36px 24px;color:var(--muted);font-size:0.82rem;
+    border-top:1px solid var(--line);
+  }
+
+  @media (max-width:720px){
+    section{padding:64px 20px;}
+    .hero{padding:80px 20px 64px;}
+    h1{font-size:1.9rem;}
+    .grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .about-row dt{padding-bottom:4px;border-bottom:none;}
+    .about-row dd{padding-top:0;}
+    .navlinks{
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--bg);border-bottom:1px solid var(--line);
+      flex-direction:column;padding:12px 24px;gap:0;
+      display:none;
+    }
+    .navlinks.open{display:flex;}
+    .navlinks a{padding:12px 0;border-bottom:1px solid var(--line);}
+    .navlinks li:last-child a{border-bottom:none;}
+    .navtoggle{display:block;}
+    .contact-box{padding:40px 24px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href="#top">Joseph Lee.</a>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#interests">Interests</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="navtoggle" id="navtoggle" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="avatar">JL</div>
+    <div class="kicker">Finance · Middle East Affairs · Leadership</div>
+    <h1>발전하고 싶은 <span class="accent">중간관리자</span>,<br>Joseph Lee입니다.</h1>
+    <p class="lede">
+      <strong>한국전력공사</strong> 재무팀장으로 암만(요르단)에서 근무하며,
+      에너지산업의 재무전략과 중동정세를 함께 들여다봅니다.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#interests">관심 분야 보기</a>
+      <a class="btn btn-outline" href="#contact">Contact</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="eyebrow">About</div>
+      <h2>소개</h2>
+      <p class="section-desc">이력과 현재 위치를 간략히 소개합니다.</p>
+
+      <dl class="about-grid">
+        <div class="about-row">
+          <dt>이름</dt>
+          <dd>Joseph Lee</dd>
+        </div>
+        <div class="about-row">
+          <dt>소속</dt>
+          <dd>한국전력공사(KEPCO) 재무팀장 · 암만(요르단) 근무</dd>
+        </div>
+        <div class="about-row">
+          <dt>학력</dt>
+          <dd>고려대학교 학사 · KAIST 석사</dd>
+        </div>
+        <div class="about-row">
+          <dt>관심 분야</dt>
+          <dd>중동정세 및 지정학 리스크, 에너지산업 재무전략, 조직관리·리더십</dd>
+        </div>
+        <div class="about-row">
+          <dt>이메일</dt>
+          <dd><a href="mailto:helado17@gmail.com">helado17@gmail.com</a></dd>
+        </div>
+      </dl>
+
+      <p class="about-note">
+        국내에서 재무 업무를 다져온 뒤 현재는 암만 주재원으로 근무하며 현지에서
+        중동 지역의 정세 변화를 가까이서 지켜보고 있습니다. 숫자로 조직을 뒷받침하는
+        재무 전문성과, 현장에서 체득한 지정학적 관점을 함께 나눌 수 있는 사람이
+        되고자 합니다.
+      </p>
+    </div>
+  </section>
+
+  <section id="interests" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="eyebrow">Interests</div>
+      <h2>관심 영역</h2>
+      <p class="section-desc">재무 실무자의 시선으로 에너지산업과 중동 지역, 조직관리를 살펴봅니다.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div class="tag">Geopolitics</div>
+          <h3>중동정세 및 지정학 리스크</h3>
+          <p>암만 현지 근무를 바탕으로 중동 지역의 정치·경제 정세 변화와 이것이 에너지 사업 및 해외 투자에 미치는 리스크를 살펴봅니다.</p>
+        </div>
+        <div class="card">
+          <div class="tag">Finance</div>
+          <h3>에너지산업 재무전략</h3>
+          <p>공기업 재무팀장으로서 해외 사업 재무관리, 예산 및 자금 전략 등 에너지산업 특유의 재무 이슈를 다룹니다.</p>
+        </div>
+        <div class="card">
+          <div class="tag">Leadership</div>
+          <h3>조직관리와 중간관리자의 역할</h3>
+          <p>실무와 리더십 사이에서 균형을 잡아야 하는 중간관리자로서, 팀을 이끌고 성장시키는 방법을 고민하고 있습니다.</p>
+        </div>
+        <div class="card">
+          <div class="tag">Global</div>
+          <h3>해외 주재 경험과 글로벌 역량</h3>
+          <p>국내 업무와는 다른 해외 현장의 의사결정 구조, 문화적 차이를 경험하며 글로벌 비즈니스 감각을 키우고 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="career">
+    <div class="wrap">
+      <div class="eyebrow">Career</div>
+      <h2>이력</h2>
+      <p class="section-desc">학업과 경력의 흐름입니다.</p>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">고려대학교</div>
+          <div class="tl-title">학사 졸업</div>
+          <div class="tl-desc">경영·경제 기초를 다지며 재무 분야로 진로를 정했습니다.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">KAIST</div>
+          <div class="tl-title">석사 과정</div>
+          <div class="tl-desc">경영 및 전략 역량을 심화했습니다.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">한국전력공사</div>
+          <div class="tl-title">입사 · 재무 실무 담당</div>
+          <div class="tl-desc">공기업 재무 업무를 수행하며 실무 전문성을 쌓았습니다.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">현재</div>
+          <div class="tl-title">암만(요르단) 재무팀장</div>
+          <div class="tl-desc">해외 사업장의 재무를 총괄하며 중동 현지에서 근무하고 있습니다.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="eyebrow" style="color:#9DBEDC;">Contact</div>
+        <h2>연락 및 네트워킹</h2>
+        <p class="section-desc">스터디·동아리 활동, 재무·중동정세 관련 교류 모두 환영합니다. 편하게 연락 주세요.</p>
+        <div class="contact-links">
+          <a class="primary" href="mailto:helado17@gmail.com">helado17@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Joseph Lee. Personal introduction page.
+</footer>
+
+<script>
+  const navtoggle = document.getElementById('navtoggle');
+  const navlinks = document.getElementById('navlinks');
+  navtoggle.addEventListener('click', () => {
+    navlinks.classList.toggle('open');
+  });
+  navlinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navlinks.classList.remove('open'));
+  });
+</script>
+
+</body>
+</html>
